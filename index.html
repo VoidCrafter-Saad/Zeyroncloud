@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VoidCraft Hosting</title>
+  <style>
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #0b0b1a; /* Deep space dark */
+  color: #ffffff;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* Header & Nav */
+header {
+  background: rgba(20, 20, 40, 0.8);
+  backdrop-filter: blur(10px);
+  padding: 1rem 5%;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  border-bottom: 1px solid #3a0ca3;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav h1 {
+  font-size: 1.8rem;
+  color: #7209b7;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+}
+
+nav ul li {
+  margin-left: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #ccc;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #4cc9f0;
+}
+
+/* Hero Section */
+.hero {
+  height: 60vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: radial-gradient(circle, #1a1a2e 0%, #0b0b1a 100%);
+  padding: 20px;
+}
+
+.hero h2 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+  background: linear-gradient(90deg, #4cc9f0, #7209b7);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero button {
+  padding: 12px 30px;
+  font-size: 1.1rem;
+  background-color: #7209b7;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: 0.3s ease;
+}
+
+.hero button:hover {
+  background-color: #3a0ca3;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(114, 9, 183, 0.3);
+}
+
+/* Section Styling */
+section {
+  padding: 60px 10%;
+  text-align: center;
+}
+
+h2 {
+  margin-bottom: 40px;
+  font-size: 2rem;
+}
+
+/* Cards Layout */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #16213e;
+  padding: 30px;
+  border-radius: 15px;
+  border: 1px solid #333;
+  transition: 0.3s;
+}
+
+.card:hover {
+  border-color: #4cc9f0;
+  transform: scale(1.02);
+}
+
+/* Plans specific styling */
+.plan h3 {
+  color: #4cc9f0;
+  margin-bottom: 10px;
+}
+
+.plan h4 {
+  margin-top: 15px;
+  font-size: 1.4rem;
+  color: #fff;
+}
+
+.popular {
+  border: 2px solid #7209b7;
+  position: relative;
+}
+
+.popular::before {
+  content: "BEST VALUE";
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #7209b7;
+  font-size: 0.7rem;
+  padding: 2px 10px;
+  border-radius: 10px;
+}
+
+/* Footer */
+footer {
+  padding: 20px;
+  background: #050510;
+  border-top: 1px solid #222;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+</head>
+<body>
+
+  <header>
+    <nav>
+      <h1>VoidCraft</h1>
+      <ul>
+        <li><a href="#plans">Plans</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Premium Minecraft Hosting</h2>
+    <p>Fast. Powerful. Lag Free.</p>
+    <button onclick="joinDiscord()">Join Discord</button>
+  </section>
+
+  <section id="features" class="features">
+    <h2>Why Choose VoidCraft?</h2>
+
+    <div class="cards">
+      <div class="card">
+        <h3>99.9% Uptime</h3>
+        <p>Your servers stay online all day.</p>
+      </div>
+
+      <div class="card">
+        <h3>DDoS Protection</h3>
+        <p>Protected against attacks.</p>
+      </div>
+
+      <div class="card">
+        <h3>Powerful Hardware</h3>
+        <p>High-performance CPUs and SSDs.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="plans" class="plans">
+    <h2>Hosting Plans</h2>
+
+    <div class="cards">
+      <div class="card plan">
+        <h3>Starter</h3>
+        <p>2GB RAM</p>
+        <h4>Pkr 120/month</h4>
+      </div>
+
+      <div class="card plan popular">
+        <h3>Pro</h3>
+        <p>6GB RAM</p>
+        <h4>Pkr 360/month</h4>
+      </div>
+
+      <div class="card plan">
+        <h3>Redstone</h3>
+        <p>12GB RAM</p>
+        <h4>Pkr 780/month</h4>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>Discord: discord.gg/voidcraft</p>
+    <p>Email: support@voidcraft.host</p>
+  </section>
+
+  <footer>
+    <p>© 2026 VoidCraft Hosting</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
